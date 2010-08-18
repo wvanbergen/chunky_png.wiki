@@ -1,5 +1,10 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+h3. Version 0.8.0
+
+* Added <code>ChunkyPNG::Image#rect</code> to draw simple rectangles.
+* Fixed composing a transparent color on a fully transparent background.
+
 h3. Version 0.7.3
 
 * Based on the suggestion of "dbussink":http://github.com/dbussink, introduced custom exception classes:
