@@ -37,7 +37,9 @@ image.save('filename.png', :fast_rgb)
 png_data = image.to_blob(:fast_rgba)
 </pre>
 
-Note that this may result in bloated files, especially if the image uses little colors.
+Note that this may result in bloated files, especially if the image uses little colors. The get the smallest images possible by sacrificing speed, use the following call:
+
+<pre>image.save('filename.png', :best_compression)</pre>
 
 h2. More information
 
