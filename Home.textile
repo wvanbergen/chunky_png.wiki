@@ -1,6 +1,6 @@
 ChunkyPNG is a pure Ruby library to read and write PNG images.
 
-See the http://rdoc.info/projects/wvanbergen/chunky_png:"API documentation" for more information.
+See the "API documentation":http://rdoc.info/projects/wvanbergen/chunky_png for more information.
 
 h2. Features
 
@@ -10,7 +10,7 @@ h2. Features
 * R/W access to all image metadata that is stored in chunks.
 * Memory efficient (uses a Fixnum, i.e. 4 bytes of memory, per pixel)
 * Reasonably fast for Ruby standards, by only using integer math and a highly optimized saving routine. [[Performance comparison]]
-* Interoperability with RMagick.
+* [[Interoperability with RMagick]].
 
 h2. Loading image data
 
@@ -24,6 +24,8 @@ rgb_data = File.read('pixeldata.rgb')
 image = ChunkyPNG::Image.from_rgb_stream(rgb_data)
 </pre>
 
+Loading these kinds of streams is 1500% faster (!) than loading the same image encoded as PNG.
+
 h2. Writing PNG files
 
 ChunkyPNG tries to detect the optimal encoding parameters when saving an image. The detection costs some time, and it may choose a slow encoding method. To override the detection mechanism, and always save as RGB or RGBA image, use the @:fast_rgba@ or @:fast_rgb@ modifier when calling save:
@@ -34,9 +36,11 @@ image.save('filename.png', :fast_rgb)
 image.to_blob(:fast_rgba)
 </pre>
 
+Note that this may result in bloated files, especially if the image uses little colors.
+
 h2. More information
 
-I have blogged about ChunkyPNG:
+I have blogged about the implementation of ChunkyPNG:
 
-* http://techblog.floorplanner.com/2010/01/14/memory-efficiency-when-using-ruby/:"Keeping ChunkyPNG memory efficient"
-* http://techblog.floorplanner.com/2010/01/17/ode-to-array-pack-and-string-unpack/:"Improving loading and saving performance of ChunkyPNG"
+* "Keeping ChunkyPNG memory efficient":http://techblog.floorplanner.com/2010/01/14/memory-efficiency-when-using-ruby/
+* "Improving loading and saving performance of ChunkyPNG":http://techblog.floorplanner.com/2010/01/17/ode-to-array-pack-and-string-unpack/
