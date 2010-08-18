@@ -1,7 +1,6 @@
 ChunkyPNG can be used to created variants of images with a different theme color. This only works for images for which the theme color is used as a solid color, or anti-aliased/composed on a single background color.
 
-<pre><code>
-image = ChunkyPNG::Image.from_file('clock.png')
+<pre><code>image = ChunkyPNG::Image.from_file('clock.png')
 
 default_theme_color = ChunkyPNG::Color.from_hex('#e10f7a')
 new_theme_color     = ChunkyPNG::Color.from_hex('#ff0000')
@@ -30,8 +29,8 @@ The updated mask image is then composed on top of the base image, generating the
 
 In code:
 
-<pre><code>
-base, mask = image.extract_mask(default_theme_color, background, tolerance)
+<pre><code>base, mask = image.extract_mask(default_theme_color, background, tolerance)
 mask.change_mask_color!(new_theme_color)
 base.compose(mask)
+image.replace(base)
 </code></pre>
