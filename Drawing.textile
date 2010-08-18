@@ -1,0 +1,40 @@
+Currently, the drawing API are rather limited. Feel free to send in patches.
+
+h2. Coordinates
+
+ChunkyPNG bases its coordinate system on how images are encoded. This means, that the top left pixel has coordinates (0, 0). The bottom-left right has coordinates (width - 1, height - 1). Graphical:
+
+<pre>(0,0)        .         (sx-1,0)
+
+.                             .
+
+(0,sy-1)     .      (sx-1,sy-1)
+</pre>
+
+h2. Drawing methods
+
+Drawing operations are defined in the @ChunkyPNG::Canvas::Drawing@ module, which is included in the Canvas class.
+
+h3. <code>ChunkyPNG::Canvas#<strong>point</strong> ( x, y, color )</code>
+
+Sets a point on the canvas, by blending the given color with the background color using alpha composition.
+
+h3. <code>ChunkyPNG::Canvas#<strong>line</strong> (x0, y0, x1, y1, color )</code>
+
+Draws an anti-aliased line from point 0 to point 1 in the given color.
+
+h2. Canvas operations
+
+Canvas operations are defined in the @ChunkyPNG::Canvas::Operations@ module, which is included in the Canvas class.
+
+h3. <code>ChunkyPNG::Canvas#<strong>compose</strong> ( other_canvas, x = 0, y = 0 )</code>
+
+Composes the <em>other_canvas</em> over the current canvas, using alpha composition.
+
+h3. <code>ChunkyPNG::Canvas#<strong>replace</strong> ( other_canvas, x = 0, y = 0 )</code>
+
+Replaces current pixels by pixels from the <em>other_canvas</em>.
+
+h3. <code>ChunkyPNG::Canvas#<strong>crop</strong> ( x, y, crop_width, crop_height )</code>
+
+Slices a new canvas of the given size out of the current canvas. Returns a new canvas object, leaving the current canvas intact.
