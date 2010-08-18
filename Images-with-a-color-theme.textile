@@ -4,8 +4,8 @@ ChunkyPNG can be used to created variants of images with a different theme color
 image = ChunkyPNG::Image.from_file('clock.png')
 default_theme_color = ChunkyPNG::Color.from_hex('#e10f7a')
 new_theme_color     = ChunkyPNG::Color.from_hex('#ff0000')
-background         = ChunkyPNG::Color::WHITE
-tolerance             = 5
+background          = ChunkyPNG::Color::WHITE
+tolerance           = 5
 
 image.change_theme_color!(default_theme_color, new_theme_color, background, tolerance)
 image.save('clock_red.png')
