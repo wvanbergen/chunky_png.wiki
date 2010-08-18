@@ -12,15 +12,13 @@ image.change_theme_color!(default_theme_color, new_theme_color, background, tole
 image.save('clock_red.png')
 </code></pre>
 
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock.png" />
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
 
 h2. How this works
 
 Basically, it will first split the original image into a base image and a mask image. The mask image contains all the pixels of the theme color, the base image all the other pixels.
 
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" />
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_mask.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_mask.png" />
 
 The color of the mask image is then updated to the new theme color:
 
@@ -28,9 +26,7 @@ The color of the mask image is then updated to the new theme color:
 
 The updated mask image is then composed on top of the base image, generating the new themed image:
 
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" />
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated_mask.png" />
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated_mask.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
 
 In code:
 
