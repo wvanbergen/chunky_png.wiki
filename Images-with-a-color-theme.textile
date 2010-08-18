@@ -1,0 +1,13 @@
+ChunkyPNG can be used to created variants of images with a different theme color. This only works for images for which the theme color is used as a solid color, or anti-aliased/composed on a single background color.
+
+<pre><code>
+image = ChunkyPNG::Image.from_file('clock.png')
+default_theme_color = ChunkyPNG::Color.from_hex('#e10f7a')
+new_theme_color     = ChunkyPNG::Color.from_hex('#ff0000')
+background     = ChunkyPNG::Color::WHITE
+tolerance   = 5
+image.change_theme_color!(default_theme_color, new_theme_color, background, tolerance)
+image.save('clock_red.png')
+</code></pre>
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
