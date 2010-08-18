@@ -1,0 +1,44 @@
+Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
+
+h3. Version 0.7.0
+
+* Added <code>:best_compression</code> saving routine to allow creating the smallest images possible.
+* Added option to control Zlib compression level while saving.
+
+h3. Version 0.6.0
+
+* Added methods to easily create different color variants of an image with a color theme. See [[Images with a color theme]] for more information.
+
+h3. Version 0.5.8
+
+* Ruby 1.8.6 compatibility fixes
+* Improved API documentation.
+
+h3. Version 0.5.5
+
+* Added alpha decomposition to extract a color mask from a themed image.
+* Improved API documentation.
+
+h3. Version 0.5.4
+
+* Added <code>point</code> and <code>line</code> anti-aliased drawing functions.
+
+h3. Version 0.5.3
+
+* Removed last occurrences of floating math to speed up the library.
+* Added importing of ABGR and BGR streams.
+* Added exporting an image as  ABGR stream.
+
+h2. Version 0.5.2
+
+* Ruby 1.9 compatibility fixes.
+* Improved speed of PNG decoding.
+* Bugfix in <em>average</em> scanline decoding filter.
+
+h2. Version 0.5.1
+
+* Added :fast_rgba and :fast_rgb saving routines, which gives a 1500% speedup to the saving routine.
+
+h2. Version 0.5.0
+
+* Complete rewrite of the earlier versions, now including awesomeness and unicorns.
