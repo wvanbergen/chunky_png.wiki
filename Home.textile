@@ -1,4 +1,4 @@
-ChunkyPNG is a pure Ruby library to read and write PNG images.
+ChunkyPNG is a pure Ruby library to read and write PNG images and access textual metadata. It has no dependency on RMagick, or any other library for that matter.
 
 See the "API documentation":http://rdoc.info/projects/wvanbergen/chunky_png for more information.
 
@@ -9,8 +9,8 @@ h2. Features
 * R/W access to the image’s pixels.
 * R/W access to all image metadata that is stored in chunks.
 * Memory efficient (uses a Fixnum, i.e. 4 bytes of memory, per pixel)
-* Reasonably fast for Ruby standards, by only using integer math and a highly optimized saving routine. [[Performance comparison]]
-* [[Interoperability with RMagick]].
+* Reasonably fast for Ruby standards, by only using integer math and a highly optimized saving routine. See [[Performance comparison]].
+* [[Interoperability with RMagick]] if you really need to.
 
 h2. Loading image data
 
