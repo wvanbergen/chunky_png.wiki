@@ -26,7 +26,7 @@ The color of the mask image is then updated to the new theme color:
 
 The updated mask image is then composed on top of the base image, generating the new themed image:
 
-<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated_mask.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_mask_updated.png" /><img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
 
 In code:
 
