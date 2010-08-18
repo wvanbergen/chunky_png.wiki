@@ -2,6 +2,7 @@ ChunkyPNG can be used to created variants of images with a different theme color
 
 <pre><code>
 image = ChunkyPNG::Image.from_file('clock.png')
+
 default_theme_color = ChunkyPNG::Color.from_hex('#e10f7a')
 new_theme_color     = ChunkyPNG::Color.from_hex('#ff0000')
 background          = ChunkyPNG::Color::WHITE
@@ -13,3 +14,28 @@ image.save('clock_red.png')
 
 <img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock.png" />
 <img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
+
+h2. How this works
+
+Basically, it will first split the original image into a base image and a mask image. The mask image contains all the pixels of the theme color, the base image all the other pixels.
+
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_mask.png" />
+
+The color of the mask image is then updated to the new theme color:
+
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_mask_updated.png" />
+
+The updated mask image is then composed on top of the base image, generating the new themed image:
+
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_base.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated_mask.png" />
+<img src="http://github.com/wvanbergen/chunky_png/raw/master/spec/resources/clock_updated.png" />
+
+In code:
+
+<pre><code>
+base, mask = image.extract_mask(default_theme_color, background, tolerance)
+mask.change_mask_color!(new_theme_color)
+base.compose(mask)
+</code></pre>
