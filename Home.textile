@@ -34,7 +34,7 @@ ChunkyPNG tries to detect the optimal encoding parameters when saving an image. 
 <pre>
 image.save('filename.png', :fast_rgb)
 # or
-image.to_blob(:fast_rgba)
+png_data = image.to_blob(:fast_rgba)
 </pre>
 
 Note that this may result in bloated files, especially if the image uses little colors.
