@@ -29,16 +29,16 @@ h3. Version 0.5.3
 * Added importing of ABGR and BGR streams.
 * Added exporting an image as  ABGR stream.
 
-h2. Version 0.5.2
+h3. Version 0.5.2
 
 * Ruby 1.9 compatibility fixes.
 * Improved speed of PNG decoding.
 * Bugfix in <em>average</em> scanline decoding filter.
 
-h2. Version 0.5.1
+h3. Version 0.5.1
 
-* Added :fast_rgba and :fast_rgb saving routines, which gives a 1500% speedup to the saving routine.
+* Added <code>:fast_rgba</code> and <code>:fast_rgb</code> saving routines, which yield a 1500% speedup when saving an image.
 
-h2. Version 0.5.0
+h3. Version 0.5.0
 
 * Complete rewrite of the earlier versions, now including awesomeness and unicorns.
