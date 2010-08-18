@@ -44,7 +44,6 @@ RMagick PNG            0.080000   0.010000   0.090000 (  0.098726)
 RMagick RGB stream     0.030000   0.030000   0.060000 (  0.045542)
 ChunkyPNG PNG          5.140000   0.050000   5.190000 (  5.432130)
 ChunkyPNG RGB stream   0.640000   0.040000   0.680000 (  0.688764)
-
 </pre>
 
 h2. Writing to memory
