@@ -24,7 +24,7 @@ h2. Writing to memory
 
 Writing a PNG image is a much faster. In this benchmark, the same 240x180 image is saved to a memory blob 50 times. I have included saving as a JPEG image using RMagick for comparison.
 
-ChunkyPNG is highly optimized to save PNG images using RGB(A) encoding. This is however not always to most efficient method of saving a PNG image, especially when the amount of colors is low. By default,  ChunkyPNG will try to save using  the most efficient encoding. Figuring this out requires some time, because the image's palette has to examined. By passing @:fast_rgb@ or @:fast_rgba@ as parameter to the @to_blob@ or @save@ method, ChunkyPNG will skip this step and always use RGB or RGBA encoding respectively. 
+ChunkyPNG is highly optimized to save PNG images using RGB(A) encoding. Unfortunately, this is however not always to most efficient method of saving a PNG image, especially when the amount of used colors is low. By default,  ChunkyPNG will try to save using  the most efficient encoding. Figuring this out requires some time, because the image's palette has to examined. By passing @:fast_rgb@ or @:fast_rgba@ as parameter to the @to_blob@ or @save@ method, ChunkyPNG will skip this step and always use RGB or RGBA encoding respectively. 
 
 Note that using Ruby 1.9.1 improves performance significantly when writing, too!
 
