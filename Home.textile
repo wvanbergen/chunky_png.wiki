@@ -1,6 +1,6 @@
 ChunkyPNG is a pure Ruby library to read and write PNG images.
 
-API RDoc: http://rdoc.info/projects/wvanbergen/chunky_png
+See the http://rdoc.info/projects/wvanbergen/chunky_png:"API documentation" for more information.
 
 h2. Features
 
@@ -33,3 +33,10 @@ image.save('filename.png', :fast_rgb)
 # or
 image.to_blob(:fast_rgba)
 </pre>
+
+h2. More information
+
+I have blogged about ChunkyPNG:
+
+* http://techblog.floorplanner.com/2010/01/14/memory-efficiency-when-using-ruby/:"Keeping ChunkyPNG memory efficient"
+* http://techblog.floorplanner.com/2010/01/17/ode-to-array-pack-and-string-unpack/:"Improving loading and saving performance of ChunkyPNG"
