@@ -41,6 +41,8 @@ Note that this may result in bloated files, especially if the image uses little 
 
 h2. More information
 
+This library is MIT licensed and compatible with Ruby 1.8.7 and Ruby 1.9.1, which is highly recommended because of performance gains. Patches are welcome.
+
 I have blogged about the implementation of ChunkyPNG:
 
 * "Keeping ChunkyPNG memory efficient":http://techblog.floorplanner.com/2010/01/14/memory-efficiency-when-using-ruby/
