@@ -31,6 +31,5 @@ In code:
 
 <pre><code>base, mask = image.extract_mask(default_theme_color, background, tolerance)
 mask.change_mask_color!(new_theme_color)
-base.compose(mask)
-image.replace(base)
+image.replace(base.compose(mask))
 </code></pre>
