@@ -9,7 +9,7 @@ h2. Features
 * R/W access to the image’s pixels.
 * R/W access to all image metadata that is stored in chunks.
 * Alpha composition of different images.
-* Memory efficient (uses a Fixnum, i.e. 4 bytes of memory, per pixel)
+* Memory efficient (uses a Fixnum, i.e. 4 or 8 bytes of memory, per pixel)
 * Reasonably fast for Ruby standards, by only using integer math and a highly optimized saving routine. See [[Performance comparison]].
 * [[Interoperability with RMagick]] if you really need to.
 
