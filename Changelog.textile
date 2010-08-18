@@ -2,7 +2,7 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
 h3. Version 0.7.2
 
-* Based on the suggestion of "dbussink":http://github.com/dbussink Introduced custom exception classes:
+* Based on the suggestion of "dbussink":http://github.com/dbussink, introduced custom exception classes:
 ** <code>ChunkyPNG::SignatureMismatch</code> is raised when the PNG signature could not be found. Usually this means the the file is not a PNG image.
 **  <code>ChunkyPNG::CRCMismatch</code> is raised when the a CRC check for a chunk in the PNG file fails.
 **  <code>ChunkyPNG::NotSupported</code> is raised when the PNG image uses a feature that ChunkyPNG does not support.
