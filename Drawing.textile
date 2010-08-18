@@ -35,6 +35,6 @@ h3. <code>ChunkyPNG::Canvas#replace ( other_canvas, x = 0, y = 0 )</code>
 
 Replaces current pixels by pixels from the <em>other_canvas</em>.
 
-h3. ChunkyPNG::Canvas#crop</strong> ( x, y, crop_width, crop_height )</code>
+h3. <code>ChunkyPNG::Canvas#crop ( x, y, crop_width, crop_height )</code>
 
 Slices a new canvas of the given size out of the current canvas. Returns a new canvas object, leaving the current canvas intact.
