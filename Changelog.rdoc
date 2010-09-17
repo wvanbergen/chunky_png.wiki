@@ -82,7 +82,7 @@ Contributions are gladly accepted, but keep the following in mind:
 
 * Fork the project, and commit your changes.
 * Always add specs, so I won't break your newly added functionality.
-* Add "yardoc":http://yardoc.org style comments to your code so we always have up-to-date documentation.
+* Add yardoc style comments (see http://yardoc.org) to your code so we always have up-to-date documentation.
 * No hard tabs or trailing whitespace please. This drives me MAD!
 * Send me a pull request.
 
