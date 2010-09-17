@@ -17,22 +17,14 @@ h2. Loading image data
 
 You can load PNG from files, IO streams or binary string:
 
-<pre><code>
-image = ChunkyPNG::Image.from_file('file.png')
+<pre><code>image = ChunkyPNG::Image.from_file('file.png')
 File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
-image = ChunkyPNG::Image.from_blob(File.read('file.png'))
-
-</code></pre>
+image = ChunkyPNG::Image.from_blob(File.read('file.png'))</code></pre>
 
 Decoding PNG files is slow. If you can control the input data, consider supplying the pixel data as an RGBA or RGB formatted stream, in which all pixels are encoded from left to right, top to bottom, using 1 byte per channel:
 
-<pre>
-rgba_data = File.read('pixeldata.rgba')
-image = ChunkyPNG::Image.from_rgba_stream(rgba_data)
-
-rgb_data = File.read('pixeldata.rgb')
-image = ChunkyPNG::Image.from_rgb_stream(rgb_data)
-</pre>
+<pre><code>image = ChunkyPNG::Image.from_rgba_stream(File.read('pixeldata.rgba')) # or
+image = ChunkyPNG::Image.from_rgb_stream(File.read('pixeldata.rgb'))</code></pre>
 
 Loading these kinds of streams is 1500% faster (!) than loading the same image encoded as PNG.
 
@@ -40,18 +32,15 @@ h2. Writing PNG files
 
 You can encode an image to a file, IO stream or binary string:
 
-<pre><code>
-image.save('filename.png')
+<pre><code>image.save('filename.png')
 File.open('newfile.png', 'wb' ) { |io| image.write(io) }
-binary_string = image.to_blob
-</code></pre>
+binary_string = image.to_blob</code></pre>
 
 h3. Encoding options
 
 ChunkyPNG tries to detect the optimal encoding parameters when saving an image. The detection costs some time, and it may choose a slow encoding method. To override the detection mechanism, and always save as RGB or RGBA image, use the @:fast_rgba@ or @:fast_rgb@ modifier when calling save:
 
-<pre><code>
-image.save('filename.png', :fast_rgb) # for RGB only images.
+<pre><code>image.save('filename.png', :fast_rgb) # for RGB only images.
 png_data = image.to_blob(:fast_rgba) # or for RGBA images.
 </code></pre>
 
