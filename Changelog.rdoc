@@ -76,18 +76,6 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
 * Complete rewrite of the earlier versions, now including awesomeness and unicorns.
 
-== Development
-
-Contributions are gladly accepted, but keep the following in mind:
-
-* Fork the project, and commit your changes.
-* Always add specs, so I won't break your newly added functionality.
-* Add yardoc style comments (see http://yardoc.org) to your code so we always have up-to-date documentation.
-* No hard tabs or trailing whitespace please. This drives me MAD!
-* Send me a pull request.
-
-After you have submitted a patch that convinces me that you understand the internals of the library, I can add you as a collaborator to the project if you wish.
-
 == Contributors
 
 * Dirkjan Bussink: http://github.com/dbussink
