@@ -10,16 +10,16 @@ See the API documentation on http://rdoc.info/github/wvanbergen/chunky_png for m
 * R/W access to all image metadata that is stored in chunks.
 * Alpha composition of different images.
 * Memory efficient (uses a Fixnum, i.e. 4 or 8 bytes of memory, per pixel)
-* Reasonably fast for Ruby standards, by only using integer math and a highly optimized saving routine. See [[Performance comparison]].
+* [[Reasonably fast|Performance comparison]] for Ruby standards, by only using integer math and a highly optimized saving routine.
 * [[Interoperability with RMagick]] if you really need to.
 
 == Loading image data
 
 You can load PNG from files, IO streams or binary string:
 
-<pre><code>image = ChunkyPNG::Image.from_file('file.png')
-File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
-image = ChunkyPNG::Image.from_blob(File.read('file.png'))</code></pre>
+  image = ChunkyPNG::Image.from_file('file.png')
+  File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
+  image = ChunkyPNG::Image.from_blob(File.read('file.png'))
 
 === Using raw RGB(A) streams
 
