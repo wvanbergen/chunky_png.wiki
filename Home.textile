@@ -21,6 +21,8 @@ You can load PNG from files, IO streams or binary string:
 File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
 image = ChunkyPNG::Image.from_blob(File.read('file.png'))</code></pre>
 
+h2. Using raw RGB(A) streams
+
 Decoding PNG files is slow. If you can control the input data, consider supplying the pixel data as an RGBA or RGB formatted stream, in which all pixels are encoded from left to right, top to bottom, using 1 byte per channel:
 
 <pre><code>image = ChunkyPNG::Image.from_rgba_stream(File.read('pixeldata.rgba')) # or
@@ -28,7 +30,20 @@ image = ChunkyPNG::Image.from_rgb_stream(File.read('pixeldata.rgb'))</code></pre
 
 Loading these kinds of streams is 1500% faster (!) than loading the same image encoded as PNG.
 
-h2. Writing PNG files
+h2. Manipulating images
+
+ChunkyPNG comes with a small library of image manipulation functions, e.g.:
+
+<pre><code>image = ChunkyPNG::Image.from_file('filename.png')
+image[0, 0] = ChunkyPNG::Color.rgba(255, 0,0, 128)
+image.line(1, 1, 10, 1, ChunkyPNG::Color.from_hex('#aa007f'))
+new_image = image.flip_horizontally.rotate_right
+image.compose(ChunkyPNG::Image.new(16, 16, ChunkyPNG::Color.rgba(10, 10, 10, 128)))
+</code></pre>
+
+See the RDoc documentation for "drawing methods":http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/Drawing and "composition operations":http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/Operations for more information.
+
+h2. Saving image data
 
 You can encode an image to a file, IO stream or binary string:
 
