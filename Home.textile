@@ -1,6 +1,6 @@
 ChunkyPNG is a pure Ruby library to read and write PNG images and access textual metadata. It has no dependency on RMagick, or any other library for that matter.
 
-See the "API documentation":http://rdoc.info/projects/wvanbergen/chunky_png for more information.
+See the "API documentation":http://rdoc.info/github/wvanbergen/chunky_png for more information.
 
 h2. Features
 
@@ -15,11 +15,20 @@ h2. Features
 
 h2. Loading image data
 
+You can load PNG from files, IO streams or binary string:
+
+<pre><code>
+image = ChunkyPNG::Image.from_file('file.png')
+File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
+image = ChunkyPNG::Image.from_blob(File.read('file.png'))
+
+</code></pre>
+
 Decoding PNG files is slow. If you can control the input data, consider supplying the pixel data as an RGBA or RGB formatted stream, in which all pixels are encoded from left to right, top to bottom, using 1 byte per channel:
 
 <pre>
 rgba_data = File.read('pixeldata.rgba')
-image = ChunkyPNG::Image.from_rgb_stream(rgba_data)
+image = ChunkyPNG::Image.from_rgba_stream(rgba_data)
 
 rgb_data = File.read('pixeldata.rgb')
 image = ChunkyPNG::Image.from_rgb_stream(rgb_data)
@@ -29,17 +38,31 @@ Loading these kinds of streams is 1500% faster (!) than loading the same image e
 
 h2. Writing PNG files
 
+You can encode an image to a file, IO stream or binary string:
+
+<pre><code>
+image.save('filename.png')
+File.open('newfile.png', 'wb' ) { |io| image.write(io) }
+binary_string = image.to_blob
+</code></pre>
+
+h3. Encoding options
+
 ChunkyPNG tries to detect the optimal encoding parameters when saving an image. The detection costs some time, and it may choose a slow encoding method. To override the detection mechanism, and always save as RGB or RGBA image, use the @:fast_rgba@ or @:fast_rgb@ modifier when calling save:
 
-<pre>
-image.save('filename.png', :fast_rgb)
-# or
-png_data = image.to_blob(:fast_rgba)
-</pre>
+<pre><code>
+image.save('filename.png', :fast_rgb) # for RGB only images.
+png_data = image.to_blob(:fast_rgba) # or for RGBA images.
+</code></pre>
 
 Note that this may result in bloated files, especially if the image uses little colors. The get the smallest images possible by sacrificing speed, use the following call:
 
-<pre>image.save('filename.png', :best_compression)</pre>
+<pre><code>image.save('filename.png', :best_compression)</code></pre>
+
+Instead of these options, you can also use a hash with specific options, e.g.:
+<pre><code>image.save('filename.png', :interlace => true, :color_mode => ChunkyPNG::COLOR_INDEXED, :compression => Zlib::NO_COMPRESSION)</code></pre>
+
+See "the RDoc documentation":http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/PNGEncoding#to_datastream-instance_method to see what options are available.
 
 h2. More information
 
