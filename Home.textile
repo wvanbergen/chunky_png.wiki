@@ -21,7 +21,7 @@ You can load PNG from files, IO streams or binary string:
 File.open('file.png', 'rb') { |io| image = ChunkyPNG::Image.from_io(io) }
 image = ChunkyPNG::Image.from_blob(File.read('file.png'))</code></pre>
 
-h2. Using raw RGB(A) streams
+h3. Using raw RGB(A) streams
 
 Decoding PNG files is slow. If you can control the input data, consider supplying the pixel data as an RGBA or RGB formatted stream, in which all pixels are encoded from left to right, top to bottom, using 1 byte per channel:
 
