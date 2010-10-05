@@ -1,5 +1,17 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Version 0.10.2
+
+* Another small fix for OilyPNG compatibility
+
+=== Version 0.10.1
+
+* Small fix for OilyPNG compatibility
+
+=== Version 0.10.0
+
+* Refactored decoding and encoding to work on binary strings instead of arrays of integers. This gives a nice speedup and uses less memory. Thanks to Yehuda Katz for the idea.
+
 === Version 0.9.2
 
 * Fixed an issue with interlaced images.
