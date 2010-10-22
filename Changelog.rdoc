@@ -104,3 +104,4 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
 * Dirkjan Bussink: http://github.com/dbussink
 * Didip Kerabat: http://github.com/didip
+* Tony Polik: http://github.com/tonypolik
