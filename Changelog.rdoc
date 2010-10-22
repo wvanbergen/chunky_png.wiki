@@ -1,5 +1,17 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Version 0.10.5
+
+* Bugfix: allow 256 instead of 255 colors for indexed images.
+
+=== Version 0.10.4
+
+* Improved handling of binary encoding for strings in Ruby 1.9.
+
+=== Version 0.10.3
+
+* Small fix to make grayscale use the B byte consistently.
+
 === Version 0.10.2
 
 * Another small fix for OilyPNG compatibility
