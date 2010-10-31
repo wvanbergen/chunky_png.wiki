@@ -3,6 +3,9 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 === Master
 
 * Decoding of 1, 2 and 4 bit indexed color images.
+* Decoding of 1, 2 and 4 bit grayscale images.
+* Decoding 16 bit images. The extra bits will be discarded, so the image will be loaded as 8 bit.
+* Used the official PNG suite to build a more complete test suite.
 
 === Version 0.10.5
 
