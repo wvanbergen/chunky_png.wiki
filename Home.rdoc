@@ -4,7 +4,7 @@ See the API documentation on http://rdoc.info/github/wvanbergen/chunky_png for m
 
 == Features
 
-* Decodes any image that the PNG standard allows. This includes all standard color modes and all transparency, interlacing and filtering options.
+* Decodes any image that the PNG standard allows. This includes all standard color modes with different bit depths and all transparency, interlacing and filtering options.
 * Encodes images supports all color modes (true color, grayscale and indexed) and transparency for all these color modes. The best color mode will be chosen automatically, based on the image’s colors.
 * R/W access to the image’s pixels.
 * R/W access to all image metadata that is stored in chunks.
