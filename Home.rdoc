@@ -4,12 +4,12 @@ See the API documentation on http://rdoc.info/github/wvanbergen/chunky_png for m
 
 == Features
 
-* Decodes almost any image that the PNG standard allows, except for images that use a different color depth than 8 bits. This includes all standard color modes and all transparency, interlacing and filtering options.
+* Decodes any image that the PNG standard allows. This includes all standard color modes and all transparency, interlacing and filtering options.
 * Encodes images supports all color modes (true color, grayscale and indexed) and transparency for all these color modes. The best color mode will be chosen automatically, based on the image’s colors.
 * R/W access to the image’s pixels.
 * R/W access to all image metadata that is stored in chunks.
 * Alpha composition of different images.
-* Memory efficient (uses a Fixnum, i.e. 4 or 8 bytes of memory, per pixel)
+* Memory efficient (uses a Fixnum, i.e. 4 or 8 bytes of memory per pixel, depending on the machine)
 * [[Reasonably fast|Performance comparison]] for Ruby standards, by only using integer math and a highly optimized saving routine.
 * [[Interoperability with RMagick]] if you really need to.
 
