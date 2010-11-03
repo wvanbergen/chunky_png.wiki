@@ -10,7 +10,7 @@ See the API documentation on http://rdoc.info/github/wvanbergen/chunky_png for m
 * R/W access to all image metadata that is stored in chunks.
 * Alpha composition of different images.
 * Memory efficient (uses a Fixnum, i.e. 4 or 8 bytes of memory per pixel, depending on the machine)
-* [[Reasonably fast|Performance comparison]] for Ruby standards, by only using integer math and a highly optimized saving routine.
+* [[Reasonably fast|Performance comparison]] for Ruby standards, by only using integer math and a optimized encoding routine. If the performance is not enough have a look at OilyPNG (see http://github.com/wvanbergen/oily_png), a mixin module that replaces the slowest routines with a C-based implementation. 
 * [[Interoperability with RMagick]] if you really need to.
 
 == Loading image data
