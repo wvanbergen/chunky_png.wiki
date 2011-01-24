@@ -1,5 +1,15 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Master
+
+* Added encoding support for 1-, 2-, and 4-bit grayscale images.
+* Cleaned up auto-detection of color mode settings. It will now choose 1 bit grayscale mode if an image only contains black and white. (The other low bitrate grayscale modes are never chosen automatically.)
+
+=== Version 0.12.0
+
+* Added support for encoding indexed images with a low bitrate. It will automatically use less bits per pixel if possible.
+* Improved testing setup. ChunkyPNG is now tested on Ruby 1.8.7, 1.9.2, JRuby and Rubinius.
+
 === Version 0.11.0
 
 * Decoding of 1, 2 and 4 bit indexed color images.
