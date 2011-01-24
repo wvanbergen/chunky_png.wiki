@@ -1,6 +1,6 @@
 ChunkyPNG is a pure Ruby library to read and write PNG images and access textual metadata. It has no dependency on RMagick, or any other library for that matter.
 
-See the API documentation on http://rdoc.info/github/wvanbergen/chunky_png for more information. Also, take a look at the [[Changelog]] to see what's new.
+See the API documentation on http://rdoc.info/gems/chunky_png/frames for more information. Also, take a look at the [[Changelog]] to see what's new.
 
 == Features
 
@@ -40,7 +40,7 @@ ChunkyPNG comes with a small library of image manipulation functions, e.g.:
   new_image = image.flip_horizontally.rotate_right
   image.compose(ChunkyPNG::Image.new(16, 16, ChunkyPNG::Color.rgba(10, 10, 10, 128)))
 
-See the RDoc documentation for drawing methods at :http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/Drawing and composition operations at http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/Operations for more information.
+See the RDoc documentation for drawing methods at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/Drawing and composition operations at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/Operations for more information.
 
 == Saving image data
 
@@ -66,7 +66,7 @@ Instead of these options, you can also use a hash with specific options, e.g.:
   image.save('filename.png', :color_mode => ChunkyPNG::COLOR_INDEXED, 
              :compression => Zlib::NO_COMPRESSION, :interlace => true)
 
-See the RDoc documentation for the to_datastream method at http://rdoc.info/github/wvanbergen/chunky_png/master/ChunkyPNG/Canvas/PNGEncoding#to_datastream-instance_method to see what options are available.
+See the RDoc documentation for the to_datastream method at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/PNGEncoding#to_datastream-instance_method to see what options are available.
 
 == Development
 
