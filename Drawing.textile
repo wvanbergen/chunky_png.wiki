@@ -15,7 +15,7 @@ h2. Drawing methods
 
 Drawing operations are defined in the @ChunkyPNG::Canvas::Drawing@ module, which is included in the Canvas class.
 
-h3. <code>ChunkyPNG::Canvas#point ( x, y, color )</code>
+h3. <code>ChunkyPNG::Canvas#compose_pixel ( x, y, color )</code>
 
 Sets a point on the canvas, by blending the given color with the background color using alpha composition.
 
@@ -23,9 +23,15 @@ h3. <code>ChunkyPNG::Canvas#line (x0, y0, x1, y1, color )</code>
 
 Draws an anti-aliased line from point 0 to point 1 in the given color.
 
+h3. <code>ChunkyPNG::Canvas#rect (x0, y0, x1, y1, stroke_color, fill_color )</code>
+
+h3. <code>ChunkyPNG::Canvas#circle (x0, y0, radius, stroke_color, fill_color )</code>
+
+h3. <code>ChunkyPNG::Canvas#polygon (points, stroke_color, fill_color )</code>
+
 h2. Canvas operations
 
-Canvas operations are defined in the @ChunkyPNG::Canvas::Operations@ module, which is included in the Canvas class.
+Canvas operations are defined in the @ChunkyPNG::Canvas::Operations@ module, which is included in the Canvas class. All the methods without a bang will return a new canvas instance. Add a bang to make them do their work in place.
 
 h3. <code>ChunkyPNG::Canvas#compose ( other_canvas, x = 0, y = 0 )</code>
 
