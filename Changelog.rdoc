@@ -2,7 +2,7 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
 === Master
 
-*Note*: the are some API changes for this release. If you are using compose or replace, these methods will no longer operate in place, but will return a new canvas instance instead. The in place versions have been renamed to <code>compose!</code> and <code>replace!</code> to be more consistent with the rest of the API.
+*Note*: the are some API changes for this release. If you are using <code>Canvas#compose</code> or <code>Canvas#replace</code>, these methods will no longer operate in place, but will return a new canvas instance instead. The in place versions have been renamed to <code>compose!</code> and <code>replace!</code> to be more consistent with the rest of the API.
 
 * Added image resampling using the nearest neighbor algorithm: <code>Canvas#resample</code>.
 * Added circle and polygon drawing methods: <code>Canvas#circle</code> and <code>Canvas#polygon</code>.
