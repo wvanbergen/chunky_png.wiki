@@ -1,6 +1,6 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
-=== Master
+=== Version 1.0
 
 *Note*: the are some API changes for this release. If you are using <code>Canvas#compose</code> or <code>Canvas#replace</code>, these methods will no longer operate in place, but will return a new canvas instance instead. The in place versions have been renamed to <code>compose!</code> and <code>replace!</code> to be more consistent with the rest of the API.
 
@@ -13,8 +13,6 @@ Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 * Cleaned up auto-detection of color mode settings. It will now choose 1 bit grayscale mode if an image only contains black and white. (The other low bitrate grayscale modes are never chosen automatically.)
 * RDoc improvements. See http://rdoc.info/gems/chunky_png/frames.
 * ChunkyPNG is now also tested on Ruby 1.8.6.
-
-These changes will be released as version 1.0. Install a release candidate by running <code>gem install chunky_png --pre</code>.
 
 === Version 0.12.0
 
