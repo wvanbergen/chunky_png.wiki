@@ -1,5 +1,24 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Version 1.1.2
+
+* Added <code>Color.to_grayscale</code> and <code>Canvas#grayscale!</code> to convert colors and canvases to grayscale.
+* Memory footprint improvement of <code>Canvas#resample!</code>
+
+=== Version 1.1.1
+
+* Added <code>Canvas#to_alpha_channel_bytes</code> and <code>Canvas#to_grayscale_stream</code> to export raw pixel data.
+* Spec suite cleanup
+
+=== Version 1.1.0
+
+* Add bezier curve drawing: <code>Canvas#bezier_curve</code>.
+* RDoc fixes & improvements.
+
+=== Version 1.0.1
+
+* Performance improvements.
+
 === Version 1.0.0
 
 *Note*: the are some API changes for this release. If you are using <code>Canvas#compose</code> or <code>Canvas#replace</code>, these methods will no longer operate in place, but will return a new canvas instance instead. The in place versions have been renamed to <code>compose!</code> and <code>replace!</code> to be more consistent with the rest of the API.
