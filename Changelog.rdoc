@@ -1,5 +1,9 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Version 1.2.0
+
+* Properly read PNG files with a tRNS chunk in color mode 0 (grayscale) or 2 (true color).
+
 === Version 1.1.2
 
 * Added <code>Color.to_grayscale</code> and <code>Canvas#grayscale!</code> to convert colors and canvases to grayscale.
