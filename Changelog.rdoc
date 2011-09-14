@@ -1,6 +1,6 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
-=== Version 1.2.3
+=== Version 1.2.4
 
 * Added data URL importing <code>Canvas.from_data_url</code>.
 
