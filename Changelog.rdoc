@@ -1,5 +1,18 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+=== Version 1.2.3
+
+* Added data URL exporting <code>Canvas#to_data_url</code> to easily use PNGs inline in CSS or HTML.
+
+=== Version 1.2.2
+
+* Workaround for performance bug in REE.
+
+=== Version 1.2.1
+
+* Added bicubic resampling of images.
+* Update resampling code to use integer math instead of floating points.
+
 === Version 1.2.0
 
 * Properly read PNG files with a tRNS chunk in color mode 0 (grayscale) or 2 (true color).
