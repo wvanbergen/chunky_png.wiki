@@ -1,5 +1,10 @@
 Changes to ChunkyPNG over the subsequent versions since version 0.5.0:
 
+
+=== Version 1.2.5
+
+* Edge case bugfix in <code>Color.decompose_alpha_component</code> that could get triggered in the <code>change_theme_color! </code> method.
+
 === Version 1.2.4
 
 * Added data URL importing <code>Canvas.from_data_url</code>.
