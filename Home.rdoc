@@ -25,8 +25,8 @@ You can load PNG from files, IO streams or binary string:
 
 Decoding PNG files is slow. If you can control the input data, consider supplying the pixel data as an RGBA or RGB formatted stream, in which all pixels are encoded from left to right, top to bottom, using 1 byte per channel:
 
-  image = ChunkyPNG::Image.from_rgba_stream(File.read('pixeldata.rgba')) # or
-  image = ChunkyPNG::Image.from_rgb_stream(File.read('pixeldata.rgb'))
+  image = ChunkyPNG::Image.from_rgba_stream(width, height, File.read('pixeldata.rgba')) # or
+  image = ChunkyPNG::Image.from_rgb_stream(width, height, File.read('pixeldata.rgb'))
 
 Loading these kinds of streams is 1500% faster (!) than loading the same image encoded as PNG.
 
