@@ -82,6 +82,6 @@ After you have submitted a patch that convinces me that you understand the inter
 
 == More information
 
-This library is MIT licensed and tested with Ruby 1.8.7, 1.9.3, 2.0.0 and Ruby 2.1.1, which is highly recommended because of performance gains. Because it is pure Ruby, it will also work on other Ruby implementations like JRuby and Rubinius.
+This library is MIT licensed and tested against all currently supported Ruby versions. Other Ruby versions and implementations may work as well, but support is not tested or guaranteed.
 
 Also, see the homepage of ChunkyPNG for more information: http://www.chunkypng.com
