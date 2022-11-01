@@ -16,3 +16,14 @@ for itself how to best create the PNG datastream.
 * `:interlace` true or false
 * `:compression` 0 - 9, or the Zlib constants such as `Zlib::BEST_COMPRESSION`
 * `:bit_depth` The bit depth to use. This option is only used for indexed images, in which case it overrides the determined minimal bit depth. For all the other color modes, a bit depth of 8 is used.
+
+## Saving a TRUECOLOR 24 bit image with a transparent pixel
+
+```ruby
+  cv = ChunkyPNG::Image.from_rgb_stream(width, height, buffer)
+  ds = cv.to_datastream(color_mode: ChunkyPNG::COLOR_TRUECOLOR, compression: Zlib::BEST_COMPRESSION, filtering: ChunkyPNG::FILTER_PAETH)
+  pixel = [0,0,0,0,0,0] # color black
+  ds.transparency_chunk = ChunkyPNG::Chunk::Transparency.new "tRNS", pixel.pack("C*")
+  ds.save("out.png")
+
+```
