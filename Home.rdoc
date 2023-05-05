@@ -66,7 +66,7 @@ Instead of these options, you can also use a hash with specific options, e.g.:
   image.save('filename.png', :color_mode => ChunkyPNG::COLOR_INDEXED, 
              :compression => Zlib::NO_COMPRESSION, :interlace => true)
 
-See the RDoc documentation for the to_datastream method at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/PNGEncoding#to_datastream-instance_method to see what options are available.
+See the RDoc documentation for the to_datastream method at http://rubydoc.info/gems/chunky_png/ChunkyPNG/Canvas/PNGEncoding#to_datastream-instance_method to see what options are available.
 
 == Development
 
