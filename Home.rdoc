@@ -1,6 +1,6 @@
 ChunkyPNG is a pure Ruby library to read and write PNG images and access textual metadata. It has no dependency on RMagick, or any other library for that matter.
 
-See the API documentation on http://rdoc.info/gems/chunky_png/frames for more information. Also, take a look at the [[Changelog]] to see what's new.
+See the API documentation on https://rubydoc.info/gems/chunky_png/frames for more information. Also, take a look at the [[Changelog]] to see what's new.
 
 == Features
 
@@ -40,11 +40,11 @@ ChunkyPNG comes with a small library of image manipulation functions, e.g.:
   new_image = image.flip_horizontally.rotate_right
   image.compose(ChunkyPNG::Image.new(16, 16, ChunkyPNG::Color.rgba(10, 10, 10, 128)))
 
-See the RDoc documentation for drawing methods at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/Drawing and composition operations at http://rdoc.info/gems/chunky_png/ChunkyPNG/Canvas/Operations for more information.
+See the RDoc documentation for drawing methods at https://rubydoc.info/gems/chunky_png/ChunkyPNG/Canvas/Drawing and composition operations at http://rubydoc.info/gems/chunky_png/ChunkyPNG/Canvas/Operations for more information.
 
 == Saving image data
 
-You can encode an image to a file, IO stream or binary string:
+You can encode an image to a file, IO stream, or binary string:
 
   image.save('filename.png')
   File.open('newfile.png', 'wb' ) { |io| image.write(io) }
